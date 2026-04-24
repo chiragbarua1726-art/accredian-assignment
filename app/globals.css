@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #315488;
+  --foreground: #e8eefc;
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --muted: #64748b;
+  --border: rgba(107, 124, 155, 0.22);
+  --brand: #4b7cff;
+  --brand-strong: #2d61f0;
+  --brand-soft: #dfe8ff;
+  --accent: #12c48b;
+  --surface-deep: #25436f;
+  --surface-mid: #345685;
+  --surface-soft: rgba(255, 255, 255, 0.1);
+  --font-body-stack: "Avenir Next", "Segoe UI", "Helvetica Neue", sans-serif;
+  --font-display-stack: "Satoshi", "Avenir Next", "Helvetica Neue", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body-stack);
+  --font-display: var(--font-display-stack);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body-stack);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection {
+  background: rgba(75, 124, 255, 0.32);
+  color: #ffffff;
+}
+
+@utility text-balance {
+  text-wrap: balance;
+}
+
+@layer components {
+  .section-shell {
+    @apply mx-auto w-full max-w-7xl px-6 sm:px-8 lg:px-12;
+  }
+}
